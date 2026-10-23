@@ -1,0 +1,26 @@
+glibc
+kconfig
+ki18n
+knotifications
+kpackage
+ksvg
+kwidgetsaddons
+libgcc
+libglvnd
+libstdc++
+libx11
+libxcb
+qt
+qt-5compat
+qt-declarative
+sonic-activities
+sonic-frameworks-color-scheme
+sonic-frameworks-core-addons
+sonic-frameworks-gui-addons
+sonic-frameworks-icon-themes
+sonic-frameworks-io
+sonic-frameworks-keybind
+sonic-frameworks-quick-ui
+sonic-frameworks-windowsystem
+sonic-frameworks-cmake-modules make
+sonic-frameworks-doctools make

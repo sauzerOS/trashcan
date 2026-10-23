@@ -1,0 +1,30 @@
+glibc
+kconfig
+kcrash
+kdeclarative
+ki18n
+kidletime
+knotifications
+kpackage
+ksvg
+kxmlgui
+libgcc
+libstdc++
+libx11
+libxcb
+libxi
+pam
+qt
+qt-declarative
+sonic-frameworks-core-addons
+sonic-frameworks-io
+sonic-frameworks-keybind
+sonic-frameworks-quick-ui
+sonic-frameworks-windowsystem
+sonic-interface-libraries
+sonic-screen-library
+xcb-util-keysyms
+kcmutils suggest configuration module
+kcmutils make
+sonic-frameworks-cmake-modules make
+sonic-frameworks-doctools make

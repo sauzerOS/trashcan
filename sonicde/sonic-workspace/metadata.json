@@ -1,0 +1,13 @@
+{
+  "url": "https://github.com/Sonic-DE/sonic-workspace",
+  "category": "extra",
+  "description": "SonicDE workspace components",
+  "info": "",
+  "license": "[\n  \"LGPL-2.0-or-later\"\n]",
+  "tags": [
+    "sonicDE"
+  ],
+  "subpackages": [
+    "sonic-x11-session"
+  ]
+}

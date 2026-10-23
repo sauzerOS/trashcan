@@ -1,0 +1,56 @@
+aurorae
+glibc
+kcmutils
+kconfig
+kcrash
+kdeclarative
+ki18n
+kitemmodels
+knewstuff
+knotifications
+kpackage
+kquickcharts
+kservice
+ksvg
+kwidgetsaddons
+kxmlgui
+lcms2
+libcanberra
+libdisplay-info
+libdrm
+libepoxy
+libgcc
+libstdc++
+libx11
+libxcb
+libxi
+libxkbcommon
+mesa
+qt
+qt-5compat
+qt-declarative
+qt-sensors
+qt-svg
+qt-tools
+sonic-activities
+sonic-decoration
+sonic-frameworks-auth
+sonic-frameworks-color-scheme
+sonic-frameworks-core-addons
+sonic-frameworks-gui-addons
+sonic-frameworks-idle-tracker
+sonic-frameworks-keybind
+sonic-frameworks-quick-ui
+sonic-frameworks-windowsystem
+sonic-interface-libraries
+sonic-keybind-daemon
+sonic-screenlocker
+sonic-silver
+sonic-x11-session runtime
+systemd-libs
+xcb-util-cursor
+xcb-util-keysyms
+xcb-util-wm
+python make
+sonic-frameworks-cmake-modules make
+sonic-frameworks-doctools make

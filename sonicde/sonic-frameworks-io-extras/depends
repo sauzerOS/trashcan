@@ -1,0 +1,43 @@
+bash
+glibc
+karchive
+kcmutils
+kconfig
+kdbusaddons
+kdnssd
+kdsoap
+kdsoap-ws-discovery-client
+ki18n
+knotifications
+kservice
+kwidgetsaddons
+libgcc
+libimobiledevice
+libkexiv2
+libmtp
+libplist
+libproxy
+libssh
+libstdc++
+libtirpc
+libxcursor
+qt
+qt-svg
+ripgrep
+smbclient
+solid
+sonic-activities
+sonic-frameworks-core-addons
+sonic-frameworks-io
+syntax-highlighting
+kimageformats suggest thumbnails for additional image formats
+qt-imageformats suggest thumbnails for additional image formats
+sonic-activities-stats suggest recently used kioslave
+taglib suggest audio file thumbnails
+gperf make
+libappimage make
+qcoro make
+sonic-activities-stats make
+sonic-frameworks-cmake-modules make
+sonic-frameworks-doctools make
+taglib make

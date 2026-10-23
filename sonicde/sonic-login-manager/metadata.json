@@ -1,0 +1,10 @@
+{
+  "url": "https://github.com/Sonic-DE/sonic-login-manager",
+  "category": "extra",
+  "description": "Sonic Login Manager",
+  "info": "",
+  "license": "[\n  \"GPL-2.0-or-later\"\n]",
+  "tags": [
+    "sonicDE"
+  ]
+}
